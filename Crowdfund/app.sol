@@ -56,7 +56,7 @@ contract CrowdFund {
     event ContributionMade(address indexed contributor, uint amount);
     event RefundIssued(address indexed contributor, uint amount);
     event RequestCreated(uint indexed requestId, string description, uint amount, address indexed recipient);
-    event VoteCast(uint indexed requestId, address indexed voter, bool supports);
+    event VoteCast(uint indexed requestId, address indexed voter, bool _supports);
     event RequestFinalized(uint indexed requestId, bool approved, uint amountDisbursed);
     event CampaignFinished(CampaignState state, uint totalRaised);
 
